@@ -1,0 +1,37 @@
+nott        0.6-3%  T=50    mean   4013.7  feasible 1/5  [1 min]
+nott        0.6-3%  T=500   mean   3795.1  feasible 4/5  [3 min]
+nott        1-5%    T=50    mean   4977.9  feasible 1/5  [4 min]
+nott        1-5%    T=500   mean   4381.9  feasible 3/5  [5 min]
+nott        2-10%   T=50    mean   6223.6  feasible 0/5  [6 min]
+nott        2-10%   T=500   mean   5738.4  feasible 0/5  [7 min]
+p000_n025   0.6-3%  T=50    mean   5972.7  feasible 0/5  [8 min]
+p000_n025   0.6-3%  T=500   mean   3780.7  feasible 0/5  [9 min]
+p000_n025   1-5%    T=50    mean   6490.0  feasible 0/5  [11 min]
+p000_n025   1-5%    T=500   mean   4080.7  feasible 0/5  [12 min]
+p000_n025   2-10%   T=50    mean   7650.6  feasible 0/5  [13 min]
+p000_n025   2-10%   T=500   mean   4671.2  feasible 0/5  [13 min]
+s000_v000   0.6-3%  T=50    mean   5341.3  feasible 0/5  [15 min]
+s000_v000   0.6-3%  T=500   mean   3657.0  feasible 0/5  [16 min]
+s000_v000   1-5%    T=50    mean   6025.6  feasible 0/5  [17 min]
+s000_v000   1-5%    T=500   mean   3437.5  feasible 0/5  [19 min]
+s000_v000   2-10%   T=50    mean   6323.2  feasible 0/5  [19 min]
+s000_v000   2-10%   T=500   mean   4322.4  feasible 0/5  [20 min]
+
+============================================================
+summary: rows = destroy fraction, columns = temperature,
+cell = mean penalty over the three instances
+============================================================
+destroy            T=50      T=500
+0.6-3%        5109.2     3744.2
+1-5%          5831.2     3966.7
+2-10%         6732.5     4910.7
+
+main effect, destroy fraction:
+  0.6-3%     4426.7
+  1-5%       4898.9
+  2-10%      5821.6
+main effect, initial temperature:
+  T=50       5891.0
+  T=500      4207.2
+
+best combination: destroy 0.6-3% with T=500 (mean over three instances 3744.2)

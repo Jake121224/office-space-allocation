@@ -1,0 +1,12 @@
+### p000_n025 (200,000 evaluations, 5 seeds)
+  5-20%  T=500   mean   6767.2   feasible 0/5
+  2-10%  T=500   mean   4671.2   feasible 0/5
+  1-5%   T=500   mean   4080.7   feasible 0/5
+  0.6-3% T=50    mean   5972.7   feasible 0/5
+
+### s000_v000 (200,000 evaluations, 5 seeds)
+  5-20%  T=500   mean   5784.5   feasible 0/5
+  2-10%  T=500   mean   4322.4   feasible 0/5
+  1-5%   T=500   mean   3437.5   feasible 0/5
+  0.6-3% T=50    mean   5341.3   feasible 0/5
+
