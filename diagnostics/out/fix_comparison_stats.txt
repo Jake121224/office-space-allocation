@@ -1,0 +1,24 @@
+NOTSHARING insertion cost fix: paired comparison (same seed, same parameters, same 500,000 evaluation budget)
+before = osa/ (the version every reported result came from); after = the same, with _insertion_cost alone changed
+
+instance    config         n  mean before   mean after  paired diff  better  worse  feas bef  feas aft  p(Wilcoxon)  s before  s after
+--------------------------------------------------------------------------------------------------------------------------------------
+nott        LNS           10      3186.8      3258.4       71.6     5     5     9/10     6/10       0.9219   44.2   49.7
+nott        ALNS          10      3482.9      3804.7      321.8     4     6     7/10     6/10       0.3750   47.5   51.4
+nott        LNS-tuned     10      3557.3      3345.7     -211.6     7     3    10/10    10/10       0.4922   43.5   48.7
+nott        ALNS-tuned    10      3624.3      3293.6     -330.8     6     4     7/10    10/10       0.4922   45.9   50.7
+s000_v000   LNS           10      4246.1      2275.6    -1970.5    10     0     1/10    10/10       0.0020   46.1   48.5
+s000_v000   ALNS          10      4396.1      2294.7    -2101.5    10     0     0/10    10/10       0.0020   46.9   51.3
+s000_v000   LNS-tuned     10      2937.6      2191.7     -745.9     7     3     3/10    10/10       0.1309   43.7   46.5
+s000_v000   ALNS-tuned    10      3000.2      2237.4     -762.8     7     3     3/10    10/10       0.0645   45.7   51.6
+--------------------------------------------------------------------------------------------------------------------------------------
+nott        all configurations  mean before   3462.9 after   3425.6  feasible 33/40 -> 32/40
+s000_v000   all configurations  mean before   3645.0 after   2249.8  feasible 7/40 -> 40/40
+
+across all 80 paired runs: the fixed version is better 56 times, worse 24 times, tied 0 times
+mean paired difference -716.2 (negative favours the fix), median -671.5
+Wilcoxon over all pairs, p = 3.009e-05
+
+Note: this comparison covers two instances (nott and s000_v000), four LNS
+      configurations and ten seeds. The conclusion applies to that range only
+      and is not extrapolated to the other six instances or other settings.

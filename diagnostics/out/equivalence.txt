@@ -1,0 +1,15 @@
+Original operator against the instrumented one: equivalence under the same seed
+(every line must read True, or the diagnostic data cannot be trusted)
+
+nott       LNS   seed=1  same solution=True  same penalty=True (2405.30)  same evaluations=True (500029)  search time original 39.8s instrumented 44.2s of which true-value overhead 4.2s
+nott       LNS   seed=2  same solution=True  same penalty=True (2456.85)  same evaluations=True (500194)  search time original 40.6s instrumented 44.9s of which true-value overhead 4.5s
+nott       LNS   seed=3  same solution=True  same penalty=True (3656.20)  same evaluations=True (500160)  search time original 40.4s instrumented 44.8s of which true-value overhead 4.4s
+nott       ALNS  seed=1  same solution=True  same penalty=True (2437.50)  same evaluations=True (500046)  search time original 42.6s instrumented 46.4s of which true-value overhead 3.9s
+nott       ALNS  seed=2  same solution=True  same penalty=True (2755.35)  same evaluations=True (500171)  search time original 43.4s instrumented 47.1s of which true-value overhead 4.1s
+nott       ALNS  seed=3  same solution=True  same penalty=True (2687.95)  same evaluations=True (500009)  search time original 42.0s instrumented 46.4s of which true-value overhead 4.1s
+s000_v000  LNS   seed=1  same solution=True  same penalty=True (4864.50)  same evaluations=True (500003)  search time original 41.8s instrumented 46.7s of which true-value overhead 4.9s
+s000_v000  LNS   seed=2  same solution=True  same penalty=True (4933.00)  same evaluations=True (500046)  search time original 42.1s instrumented 48.2s of which true-value overhead 5.7s
+s000_v000  LNS   seed=3  same solution=True  same penalty=True (4570.00)  same evaluations=True (500040)  search time original 42.1s instrumented 48.0s of which true-value overhead 5.6s
+s000_v000  ALNS  seed=1  same solution=True  same penalty=True (3930.50)  same evaluations=True (500029)  search time original 47.0s instrumented 52.9s of which true-value overhead 5.3s
+s000_v000  ALNS  seed=2  same solution=True  same penalty=True (4873.50)  same evaluations=True (500186)  search time original 46.4s instrumented 51.6s of which true-value overhead 4.6s
+s000_v000  ALNS  seed=3  same solution=True  same penalty=True (5600.00)  same evaluations=True (500025)  search time original 44.4s instrumented 51.1s of which true-value overhead 6.4s
